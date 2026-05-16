@@ -1,0 +1,493 @@
+/* تنسيق عام للملف الأصلي */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  overflow-x: hidden;
+}
+
+/* الشريط العلوي */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #0b3d2e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 80px;
+  z-index: 1000;
+}
+
+.navbar .logo img {
+  height: 45px;
+}
+
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* قسم البحث (Hero) */
+.hero {
+  background-color: #0b3d2e;
+  padding: 120px 80px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  min-height: 500px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  width: 100%;
+  max-width: 450px;
+  display: block;
+}
+
+.hero-image {
+  position: relative;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image .building {
+  width: 100%;
+  max-width: 400px;
+  z-index: 2;
+}
+
+.hero-image .cloud {
+  position: absolute;
+  width: 120px;
+  z-index: 1;
+}
+
+/* ضبط أماكن الغيوم يدوياً */
+.hero-image .cloud:nth-child(1) {
+  top: -50px;
+  left: 40%;
+}
+
+.hero-image .cloud:nth-child(2) {
+  bottom: 230px;
+  right: 20%;
+}
+
+/* القسم الثاني */
+.second {
+  
+  padding: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  gap: 60px;
+}
+
+.second-image img {
+  width: 450px;
+  border-radius: 15px;
+}
+
+.second-text {
+  max-width: 450px;
+}
+
+.second-text h2 {
+  font-size: 32px;
+  color: #0b3d2e;
+  margin-bottom: 15px;
+}
+
+.second-text p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.second-text img[alt="sign up"] {
+  width: 150px;
+  cursor: pointer;
+}
+
+.orange-line {
+  margin-top: 50px;
+  width: 250px;
+}
+
+/* قسم Best Property */
+.best-property {
+  padding: 80px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.best-property h2 {
+  font-size: 32px;
+  color: #0b3d2e;
+  margin-bottom: 40px;
+}
+
+.property-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.property-card {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.property-card img:first-child {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.property-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.property-info h3 {
+  font-size: 18px;
+  color: #0b3d2e;
+}
+
+.star-icon {
+  width: 20px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* وسعنا المسافة قليلاً لتكون مريحة للعين */
+  margin-bottom: 10px;
+}
+
+.location-icon {
+  width: 16px !important; /* أضفنا !important لضمان التصغير */
+  height: auto !important;
+  margin-right: 5px;
+}
+
+.location span {
+  font-size: 14px;
+  color: #777;
+  line-height: 1; /* لضمان استقامة النص مع الأيقونة */
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #0b3d2e;
+  margin-bottom: 15px;
+}
+
+.details-btn-img {
+  width: 130px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+}
+
+/* النقاط */
+.dots {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dots img {
+  width: 12px;
+}
+
+/* قسم الخدمات */
+.services {
+  padding: 60px 80px 20px;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 32px;
+  color: #0b3d2e;
+}
+
+.services p {
+  max-width: 700px;
+  margin: 15px auto;
+  color: #666;
+}
+
+/* قسم الخدمات التفصيلية */
+
+.property-services {
+  padding: 40px 80px 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+
+.left-image img {
+  width: 450px;
+  border-radius: 15px;
+}
+
+.right-boxes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.service-box {
+  position: relative;
+  width: 240px;
+  height: 180px;
+}
+
+.box-bg {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.box-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 85%;
+  text-align: center;
+  color: white;
+}
+
+
+.box-text h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.box-text p {
+  font-size: 12px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+/* بوابة العميل */
+.customer-portal, .customer-default {
+  padding: 80px;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+}
+
+.left-side {
+  width: 65%;
+}
+
+.right-side {
+  width: 30%;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.ai-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.customer-portal .property-card {
+  width: 100%;
+  padding: 10px;
+}
+
+.price-box {
+  position: relative;
+  display: inline-block;
+  width: 150px;   /* حجم المربع */
+  margin-top: 10px;
+}
+
+.price-box img {
+  width: 100%;
+  display: block;
+}
+
+.price-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.calendar-img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* بوابة العميل الافتراضية */
+.empty-properties {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.buildings-img {
+  width: 350px;
+  margin: 0 auto 20px;
+}
+
+.browse-btn {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.browse-box {
+  width: 180px;
+}
+
+.browse-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+}
+/* صفحة الفواتير */
+.billing-page {
+  padding: 80px;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.receipt-details {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* المربعات */
+.receipt-box,
+.details-box {
+  position: relative;
+  flex: 1;
+  height: 200px;
+}
+
+/* الصورة داخل المربع */
+.box-bg {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  display: block;
+}
+
+/* النص فوق الصورة */
+.box-text {
+  position: absolute;
+  top: 50%; /* لو بدك النص يطلع شوي لفوق غيّريها إلى 35% */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 85%;
+  text-align: left;
+  color: #333;
+}
+
+.box-text h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.box-text p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+
+
+.invoice-table {
+  margin-top: 0px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #f2c94c; /* لون أصفر من التصميم */
+  padding: 15px;
+  text-align: left;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
